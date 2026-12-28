@@ -2,7 +2,7 @@
 Create Web Applications With JavaScript on the Server And Client Side Using Your Own WebServer
 
 jswebserver is a GraalVM JDK JavaScript that allows developers to build a localized web sites.
-similar to whitefoxsqltool: https://github.com/LaranIkal/whitefoxsqltool
+similar to whitefoxsqltool: https://github.com/CarlosKassab/whitefoxsqltool
 
 ===>>> What is jswebserver:
   - A very light web server app that works with Java 25 and up.
